@@ -1,6 +1,6 @@
 # hssh
 
-A small interactive SSH host manager for Linux, written in Rust.
+A lightweight, interactive SSH host manager for Linux. Organize your servers and connect with a clean terminal interface.
 
 ## Install
 
