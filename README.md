@@ -1,28 +1,84 @@
+
 # hssh
 
-A lightweight, interactive SSH host manager for Linux. Organize your servers and connect with a clean terminal interface.
+A lightweight, interactive SSH host manager for Linux and Windows.
 
-## Install
+Organize your servers and connect with a clean terminal interface.
 
-Requires Rust/Cargo and OpenSSH (`sudo pacman -S rust openssh` on Arch Linux if needed).
+## Features
 
-From this project directory:
+- Interactive terminal interface
+- Add, remove and list SSH hosts
+- Connect directly using host aliases
+- Cross-platform configuration
+- Uses native OpenSSH
+- No passwords stored
 
-```sh
+## Requirements
+
+- Rust / Cargo
+- OpenSSH Client
+
+### Linux (Arch)
+
+```bash
+sudo pacman -S rust openssh
+```
+
+### Windows
+
+Install Rust using rustup and enable the OpenSSH Client.
+
+Check OpenSSH:
+
+```powershell
+ssh -V
+```
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Maxim-Lutz1/hssh.git
+cd hssh
+```
+
+Install:
+
+```bash
 cargo install --path .
 ```
 
-Make sure `~/.cargo/bin` is in your `PATH` (Arch's usual Rust setup handles this).
-
 ## Usage
 
-```sh
-hssh add       # Add a device interactively
-hssh           # Select a device with arrow keys and Enter
-hssh list      # List saved devices
-hssh remove    # Remove a device
-hssh mypi      # Connect directly to the alias "mypi"
+```bash
+hssh add
+hssh
+hssh list
+hssh remove
+hssh mypi
+hssh help
 ```
 
-Devices are saved in `~/.config/hssh/hosts.toml` (or `$XDG_CONFIG_HOME/hssh/hosts.toml`).
-SSH authentication and host verification are handled by OpenSSH. No passwords are saved by hssh.
+## Configuration
+
+Linux:
+
+```text
+~/.config/hssh/hosts.toml
+```
+
+Windows:
+
+```text
+%APPDATA%\hssh\hosts.toml
+```
+
+SSH authentication and host verification are handled by OpenSSH.
+
+No passwords are saved by hssh.
+
+## License
+
+MIT

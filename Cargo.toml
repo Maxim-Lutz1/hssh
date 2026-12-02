@@ -1,9 +1,11 @@
+
 [package]
 name = "hssh"
 version = "0.1.0"
 edition = "2021"
 description = "A tiny interactive SSH host manager"
 license = "MIT"
+repository = "https://github.com/Maxim-Lutz1/hssh"
 
 [dependencies]
 dialoguer = "0.11"
